@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#147 Hirst Painting - Beginner</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><circle cx="13" cy="13" r="7" fill="#e63946"/><circle cx="27" cy="13" r="7" fill="#f2c94c"/><circle cx="41" cy="13" r="7" fill="#2a9d8f"/><circle cx="13" cy="27" r="7" fill="#457b9d"/><circle cx="27" cy="27" r="7" fill="#f4845f"/><circle cx="41" cy="27" r="7" fill="#6a994e"/><circle cx="13" cy="41" r="7" fill="#bc4749"/><circle cx="27" cy="41" r="7" fill="#1d3557"/><circle cx="41" cy="41" r="7" fill="#e9c46a"/></svg>
+<div><h1>#147 Hirst Painting</h1><p>Beginner &middot; Generative spot painting, after Damien Hirst</p></div></header>
+<main>
+<aside class="panel"><h2>Controls</h2>
+<label>Palette</label><select id="palette"></select><div class="swatches" id="swatches"></div>
+<label>Grid size <span class="val" id="gridVal"></span></label><input type="range" id="grid" min="4" max="30" value="12">
+<label>Dot size <span class="val" id="dotVal"></span></label><input type="range" id="dot" min="20" max="95" value="72">
+<label>Randomness (jitter + missing) <span class="val" id="randVal"></span></label><input type="range" id="rand" min="0" max="100" value="12">
+<label>Background</label><select id="bg"><option value="#ffffff">White</option><option value="#f6ecd4">Cream</option><option value="#14181b">Black</option><option value="#eef3f6">Pale grey-blue</option></select>
+<button id="regen">Regenerate painting</button>
+<button class="ghost" id="download">Download PNG</button>
+<p style="color:#777;font-size:13px" id="seedLine"></p></aside>
+<section class="frame"><canvas id="canvas" width="900" height="900"></canvas>
+<p class="caption" id="caption"></p></section>
+</main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body></html>
